@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/ecommerce-app/static/css/main.a018aaeb.css",
+    "main.js": "/ecommerce-app/static/js/main.b169652d.js",
+    "static/js/453.978ba5a0.chunk.js": "/ecommerce-app/static/js/453.978ba5a0.chunk.js",
+    "static/media/samsung16.jpg": "/ecommerce-app/static/media/samsung16.b8094a7dcc9fbd227f09.jpg",
+    "static/media/Apple1 pro16.webp": "/ecommerce-app/static/media/Apple1 pro16.5f748a81e3113913e56c.webp",
+    "index.html": "/ecommerce-app/index.html",
+    "main.a018aaeb.css.map": "/ecommerce-app/static/css/main.a018aaeb.css.map",
+    "main.b169652d.js.map": "/ecommerce-app/static/js/main.b169652d.js.map",
+    "453.978ba5a0.chunk.js.map": "/ecommerce-app/static/js/453.978ba5a0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a018aaeb.css",
+    "static/js/main.b169652d.js"
+  ]
+}
